@@ -1,3 +1,10 @@
+libyuv (0.0.1949.20260706-1deepin3) unstable; urgency=medium
+
+  * Restore dropped substvars since we downgraded debhelper compat from 14
+    back to 13.
+
+ -- Tianyu Chen <sweetyfish@deepin.org>  Thu, 17 Dec 2026 10:12:47 +0800
+
 libyuv (0.0.1949.20260706-1deepin2) unstable; urgency=medium
 
   * Rebuild with LTO enabled (dpkg vendor feature optimize/lto).

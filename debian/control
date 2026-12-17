@@ -23,6 +23,7 @@ Architecture: any
 Multi-Arch: same
 Depends:
  libyuv0 (= ${binary:Version}),
+ ${misc:Depends},
 Description: ${source:Synopsis} (development files)
  ${source:Extended-Description}
  .
@@ -32,6 +33,8 @@ Package: libyuv-utils
 Architecture: any
 Depends:
  libyuv0 (= ${binary:Version}),
+ ${misc:Depends},
+ ${shlibs:Depends},
 Description: ${source:Synopsis} (utilities)
  ${source:Extended-Description}
  .
@@ -41,6 +44,9 @@ Description: ${source:Synopsis} (utilities)
 Package: libyuv0
 Architecture: any
 Multi-Arch: same
+Depends:
+ ${misc:Depends},
+ ${shlibs:Depends},
 Provides:
  libyuv,
 Conflicts:
